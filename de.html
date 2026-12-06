@@ -181,6 +181,19 @@
     @media(max-width:680px){.winter-grid{grid-template-columns:1fr}}
   </style>
   <style>:root{--story-caption:"Kultur kennt keine Grenzen."}</style>
+  <style>
+    .hero.hero-layout { min-height:0; align-items:center; }
+    .hero-with-ad { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); align-items:center; gap:clamp(1.25rem,4vw,3rem); padding:clamp(3.2rem,7vw,6rem) 0; }
+    .hero-with-ad .hero-message { min-width:0; }
+    .hero-with-ad h1,html[lang="de"] .hero-with-ad h1 { font-size:clamp(2.7rem,5.25vw,5.7rem); overflow-wrap:anywhere; }
+    .hero-ad { min-width:0; }
+    .hero-ad video { width:100%; display:block; aspect-ratio:16/9; max-height:430px; object-fit:contain; background:#0b0b0b; border:1px solid rgba(242,194,48,.35); border-radius:18px; box-shadow:0 12px 42px rgba(0,0,0,.4); }
+    @media(max-width:760px){
+      .hero-with-ad{grid-template-columns:1fr;padding:2rem 0 2.5rem;gap:1.15rem}
+      .hero-with-ad h1,html[lang="de"] .hero-with-ad h1{font-size:clamp(2.4rem,10vw,4.2rem)}
+      .hero-with-ad .hero-actions{margin-top:1rem}
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Zu den Produkten springen</a>
@@ -194,14 +207,22 @@
     </nav>
   </header>
   <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-content">
+    <section class="hero hero-layout" id="top">
+      <div class="hero-content hero-with-ad">
+        <div class="hero-message">
         <p class="eyebrow">Unabhängige Streetwear</p>
         <h1>Freiheit in jedem Faden.</h1>
         <p class="hero-copy">Bedruckte Hoodies, schwarze Trainingshosen und bestickte Beanies. Unabhängige Streetwear mit ghanaischen Wurzeln, geprägt von Musik und Selbstausdruck.</p>
         <div class="hero-actions">
           <a class="button" href="#winter-picks">Winter-Favoriten entdecken</a>
           <a class="button secondary" href="#collection">Ganze Kollektion ansehen</a>
+        </div>
+        </div>
+        <div class="hero-ad">
+          <video controls autoplay muted loop playsinline preload="metadata" aria-label="FREEGATEWEAR Streetwear-Werbung">
+          <source src="videos/freegate-ad.mp4" type="video/mp4">
+          Dein Browser unterstützt die Videowiedergabe nicht.
+        </video>
         </div>
       </div>
     </section>
@@ -292,14 +313,6 @@
           <a class="button secondary" href="https://www.paypal.biz/BlaqqBurna" target="_blank" rel="noopener noreferrer">Mit PayPal unterstützen</a>
           <p>Freiwilliger, einmaliger Beitrag. Den Betrag bestimmst du selbst bei PayPal.</p>
         </div>
-      </div>
-    </section>
-    <section class="section video-ad-section" aria-label="FREEGATEWEAR Werbevideo">
-      <div class="video-container">
-        <video controls playsinline preload="none" aria-label="FREEGATEWEAR Streetwear-Werbung">
-          <source src="videos/freegate-ad.mp4" type="video/mp4">
-          Dein Browser unterstützt die Videowiedergabe nicht.
-        </video>
       </div>
     </section>
     <section class="section" id="launch">

@@ -172,12 +172,13 @@
     .language-switch a{font-size:.8rem;padding:.45rem .6rem;border-radius:.5rem;text-decoration:none}
     .language-switch a[aria-current="page"]{color:#0b0b0b;background:var(--gold)}
     .winter-picks{scroll-margin-top:6rem}
-    .winter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+    .winter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
     .winter-card{background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
     .winter-card img{width:100%;aspect-ratio:1.55;object-fit:contain;background:#fff}
     .winter-card-copy{padding:1.2rem}
     .winter-card h3{margin:0 0 .45rem;font-size:1.2rem}
     .winter-card p{color:#d8d6d0;margin:0 0 .9rem}
+    @media(max-width:960px){.winter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:680px){.winter-grid{grid-template-columns:1fr}}
   </style>
   <script>if(new URLSearchParams(location.search).get('lang')==='de'){location.replace('de.html'+location.hash);}</script>
@@ -228,8 +229,11 @@
     </section>
     <div class="stripe" aria-hidden="true"></div>
     <section class="section winter-picks" id="winter-picks" aria-labelledby="winter-picks-title">
-      <div class="section-head"><p class="eyebrow">Winter picks</p><h2 id="winter-picks-title">Black and gold for winter.</h2><p>Three pieces to start with: our snowboarding Santa hoodie, the all-black track pants and our embroidered beanie.</p></div>
+      <div class="section-head"><p class="eyebrow">Winter picks</p><h2 id="winter-picks-title">Black and gold for winter.</h2><p>Meet the new windbreaker, our snowboarding Santa hoodie, the all-black track pants and our embroidered beanie. Order and pay on Etsy.</p></div>
       <div class="winter-grid">
+        <article class="winter-card" id="windbreaker"><img src="https://i.etsystatic.com/59865139/r/il/02399b/8994420314/il_794xN.8994420314_dnd4.jpg" alt="Black hooded FREEGATEWEAR windbreaker with a gold chest wordmark" loading="lazy" decoding="async">
+          <div class="winter-card-copy"><h3>Black Hooded Windbreaker</h3><p>Lightweight jacket with a gold chest wordmark. Water-resistant in light rain, not waterproof. Sizes XS–3XL.</p><a class="product-action" href="https://www.etsy.com/de-en/listing/4634007031/black-hooded-windbreaker-with-gold">Shop the windbreaker on Etsy ↗</a></div>
+        </article>
         <article class="winter-card"><img src="https://i.etsystatic.com/59865139/r/il/803690/8993844188/il_fullxfull.8993844188_pblf.jpg" alt="Sleigh Mode hoodie with gold FREEGATEWEAR chest print" loading="lazy" decoding="async">
           <div class="winter-card-copy"><h3>Sleigh Mode Christmas Hoodie</h3><p>Vintage Black with a gold chest wordmark and a 26 cm snowboarding Santa print on the back.</p><a class="product-action" href="https://freegatewear.etsy.com/listing/4632673663">Shop the Santa hoodie ↗</a></div>
         </article>

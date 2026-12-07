@@ -172,12 +172,13 @@
     .language-switch a{font-size:.8rem;padding:.45rem .6rem;border-radius:.5rem;text-decoration:none}
     .language-switch a[aria-current="page"]{color:#0b0b0b;background:var(--gold)}
     .winter-picks{scroll-margin-top:6rem}
-    .winter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+    .winter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
     .winter-card{background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
     .winter-card img{width:100%;aspect-ratio:1.55;object-fit:contain;background:#fff}
     .winter-card-copy{padding:1.2rem}
     .winter-card h3{margin:0 0 .45rem;font-size:1.2rem}
     .winter-card p{color:#d8d6d0;margin:0 0 .9rem}
+    @media(max-width:960px){.winter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:680px){.winter-grid{grid-template-columns:1fr}}
   </style>
   <style>:root{--story-caption:"Kultur kennt keine Grenzen."}</style>
@@ -228,8 +229,11 @@
     </section>
     <div class="stripe" aria-hidden="true"></div>
     <section class="section winter-picks" id="winter-picks" aria-labelledby="winter-picks-title">
-      <div class="section-head"><p class="eyebrow">Winter-Favoriten</p><h2 id="winter-picks-title">Schwarz und Gold für den Winter.</h2><p>Drei Teile für den Einstieg: der Hoodie mit Snowboard-Santa, die komplett schwarze Trainingshose und unsere bestickte Beanie.</p></div>
+      <div class="section-head"><p class="eyebrow">Winter-Favoriten</p><h2 id="winter-picks-title">Schwarz und Gold für den Winter.</h2><p>Entdecke den neuen Windbreaker, den Hoodie mit Snowboard-Santa, die komplett schwarze Trainingshose und unsere bestickte Beanie. Du bestellst und bezahlst auf Etsy.</p></div>
       <div class="winter-grid">
+        <article class="winter-card" id="windbreaker"><img src="https://i.etsystatic.com/59865139/r/il/02399b/8994420314/il_794xN.8994420314_dnd4.jpg" alt="Schwarzer FREEGATEWEAR-Windbreaker mit Kapuze und goldfarbenem Brustschriftzug" loading="lazy" decoding="async">
+          <div class="winter-card-copy"><h3>Schwarzer Windbreaker mit Kapuze</h3><p>Leichte Jacke mit goldfarbenem Brustschriftzug. Wasserabweisend bei leichtem Regen, nicht wasserdicht. Größen XS bis 3XL.</p><a class="product-action" href="https://www.etsy.com/de-en/listing/4634007031/black-hooded-windbreaker-with-gold">Windbreaker auf Etsy kaufen ↗</a></div>
+        </article>
         <article class="winter-card"><img src="https://i.etsystatic.com/59865139/r/il/803690/8993844188/il_fullxfull.8993844188_pblf.jpg" alt="Sleigh Mode Hoodie mit goldfarbenem FREEGATEWEAR-Brustdruck" loading="lazy" decoding="async">
           <div class="winter-card-copy"><h3>Sleigh Mode Weihnachtshoodie</h3><p>Vintage Black mit goldfarbenem Brustschriftzug und einem 26 cm breiten Snowboard-Santa-Motiv auf dem Rücken.</p><a class="product-action" href="https://freegatewear.etsy.com/listing/4632673663">Santa-Hoodie kaufen ↗</a></div>
         </article>

@@ -188,8 +188,9 @@
     .hero-with-ad .hero-message { min-width:0; }
     .hero-with-ad h1,html[lang="de"] .hero-with-ad h1 { font-size:clamp(2.7rem,5.25vw,5.7rem); overflow-wrap:anywhere; }
     .hero-ad { min-width:0; }
-    .hero-feature { overflow:hidden; background:#151515; border:1px solid rgba(242,194,48,.35); border-radius:18px; box-shadow:0 12px 42px rgba(0,0,0,.4); }
-    .hero-feature img { width:100%; height:clamp(210px,32vw,350px); object-fit:contain; background:#fff; }
+    .hero-feature { display:grid; grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr); align-items:center; gap:0; padding:0; margin:clamp(20px,4vw,48px) auto 0; overflow:hidden; background:#151515; border:1px solid rgba(242,194,48,.35); border-radius:18px; box-shadow:0 12px 42px rgba(0,0,0,.4); }
+    .hero-feature img { display:block; width:100%; height:clamp(200px,24vw,280px); object-fit:contain; background:#fff; }
+    @media(max-width:620px) { .hero-feature { grid-template-columns:1fr; } .hero-feature img { height:230px; } }
     .hero-feature-copy { padding:clamp(16px,3vw,26px); }
     .hero-feature-copy h2 { font-size:clamp(1.3rem,2.4vw,2rem); margin:0 0 8px; line-height:1.15; }
     .hero-feature-copy p { margin:0 0 12px; color:#d8d6d0; }
@@ -229,21 +230,27 @@
           <a class="button secondary" href="#collection">Browse the full collection</a>
         </div>
         </div>
-        <div class="hero-ad hero-feature">
+        <div class="hero-ad">
+          <video controls autoplay muted loop playsinline preload="metadata" aria-label="FREEGATEWEAR streetwear advertisement">
+          <source src="videos/freegate-ad.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        </div>
+      </div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+    <section class="section hero-feature" id="featured-product" aria-labelledby="featured-product-title">
           <a href="https://www.etsy.com/listing/4605460966" aria-label="Shop the Forest Green Lion Graphic Hoodie on Etsy"><img src="https://i.etsystatic.com/59865139/r/il/f00620/8830213193/il_794xN.8830213193_jk5v.jpg" alt="Forest-green FREEGATEWEAR hoodie with the Live the Vibe lion print" decoding="async" fetchpriority="high"></a>
           <div class="hero-feature-copy">
-            <p class="product-label">Featured design · Live the Vibe</p>
-            <h2>Forest Green Lion Graphic Hoodie</h2>
-            <p>Our first Lion hoodie is on its way. Made to order in six sizes; see the current price and delivery options on Etsy.</p>
+            <p class="product-label">First sale · Live the Vibe</p>
+            <h2 id="featured-product-title">Forest Green Lion Graphic Hoodie</h2>
+            <p>The design behind our first FREEGATEWEAR order. Made to order in six sizes; see the current price and delivery options on Etsy.</p>
             <div class="hero-feature-links">
               <a class="button" href="https://www.etsy.com/listing/4605460966">Shop the Lion hoodie ↗</a>
               <a class="product-action" href="https://www.instagram.com/freegatewear/reel/Dhij0_zyW-N/" target="_blank" rel="noopener noreferrer">Watch our shipping update ↗</a>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-    <div class="stripe" aria-hidden="true"></div>
+        </section>
     <section class="section winter-picks" id="winter-picks" aria-labelledby="winter-picks-title">
       <div class="section-head"><p class="eyebrow">Winter picks</p><h2 id="winter-picks-title">Black and gold for winter.</h2><p>Explore our windbreaker, golden lion hoodie, all-black track pants and embroidered beanie. Order and pay on Etsy.</p></div>
       <div class="winter-grid">

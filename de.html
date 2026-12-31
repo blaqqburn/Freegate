@@ -105,7 +105,7 @@
     .footer-links a:hover,.footer-links a:focus-visible { color:var(--gold); }
     :focus-visible { outline:3px solid #fff; outline-offset:4px; }
     @media (max-width:860px) {
-      nav a:not(.button) { display:none; }
+      nav > a:not(.button) { display:none; }
       .hero { min-height:650px; }
       .hero::before { background-position:66% center; }
       .hero::after { background:linear-gradient(0deg,#0b0b0b 0%,rgba(0,0,0,.64) 70%,rgba(0,0,0,.25)); }
@@ -188,6 +188,16 @@
     .hero-with-ad .hero-message { min-width:0; }
     .hero-with-ad h1,html[lang="de"] .hero-with-ad h1 { font-size:clamp(2.7rem,5.25vw,5.7rem); overflow-wrap:anywhere; }
     .hero-ad { min-width:0; }
+    .hero-feature { overflow:hidden; background:#151515; border:1px solid rgba(242,194,48,.35); border-radius:18px; box-shadow:0 12px 42px rgba(0,0,0,.4); }
+    .hero-feature img { width:100%; height:clamp(210px,32vw,350px); object-fit:contain; background:#fff; }
+    .hero-feature-copy { padding:clamp(16px,3vw,26px); }
+    .hero-feature-copy h2 { font-size:clamp(1.3rem,2.4vw,2rem); margin:0 0 8px; line-height:1.15; }
+    .hero-feature-copy p { margin:0 0 12px; color:#d8d6d0; }
+    .hero-feature-links { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; }
+    .hero-feature-links .product-action { margin-top:0; }
+    .language-switch a { display:inline-flex; align-items:center; justify-content:center; min-height:32px; min-width:32px; }
+    @media(max-width:560px) { .site-header nav { gap:5px; } .site-header nav .button { padding:8px 10px; font-size:.75rem; } .language-switch { padding:2px; gap:1px; } .language-switch a { padding:4px; min-width:29px; } }
+
     .hero-ad video { width:100%; display:block; aspect-ratio:16/9; max-height:430px; object-fit:contain; background:#0b0b0b; border:1px solid rgba(242,194,48,.35); border-radius:18px; box-shadow:0 12px 42px rgba(0,0,0,.4); }
     @media(max-width:760px){
       .hero-with-ad{grid-template-columns:1fr;padding:2rem 0 2.5rem;gap:1.15rem}
@@ -219,23 +229,29 @@
           <a class="button secondary" href="#collection">Ganze Kollektion ansehen</a>
         </div>
         </div>
-        <div class="hero-ad">
-          <video controls autoplay muted loop playsinline preload="metadata" aria-label="FREEGATEWEAR Streetwear-Werbung">
-          <source src="videos/freegate-ad.mp4" type="video/mp4">
-          Dein Browser unterstützt die Videowiedergabe nicht.
-        </video>
+        <div class="hero-ad hero-feature">
+          <a href="https://www.etsy.com/listing/4605460966" aria-label="Waldgrünen Lion Graphic Hoodie auf Etsy kaufen"><img src="https://i.etsystatic.com/59865139/r/il/f00620/8830213193/il_794xN.8830213193_jk5v.jpg" alt="Waldgrüner FREEGATEWEAR Hoodie mit Live the Vibe Löwenmotiv" decoding="async" fetchpriority="high"></a>
+          <div class="hero-feature-copy">
+            <p class="product-label">Design im Fokus · Live the Vibe</p>
+            <h2>Lion Graphic Hoodie – Waldgrün</h2>
+            <p>Unser erster Lion Hoodie ist unterwegs. Auf Bestellung gefertigt, in sechs Größen. Aktuelle Preise und Lieferoptionen findest du auf Etsy.</p>
+            <div class="hero-feature-links">
+              <a class="button" href="https://www.etsy.com/listing/4605460966">Lion Hoodie kaufen ↗</a>
+              <a class="product-action" href="https://www.instagram.com/freegatewear/reel/Dhij0_zyW-N/" target="_blank" rel="noopener noreferrer">Unser Versand-Video ansehen ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
     <div class="stripe" aria-hidden="true"></div>
     <section class="section winter-picks" id="winter-picks" aria-labelledby="winter-picks-title">
-      <div class="section-head"><p class="eyebrow">Winter-Favoriten</p><h2 id="winter-picks-title">Schwarz und Gold für den Winter.</h2><p>Entdecke den neuen Windbreaker, den Hoodie mit Snowboard-Santa, die komplett schwarze Trainingshose und unsere bestickte Beanie. Du bestellst und bezahlst auf Etsy.</p></div>
+      <div class="section-head"><p class="eyebrow">Winter-Favoriten</p><h2 id="winter-picks-title">Schwarz und Gold für den Winter.</h2><p>Entdecke unseren Windbreaker, den Hoodie mit goldenem Löwen, die schwarze Trainingshose und unsere bestickte Beanie. Du bestellst und bezahlst auf Etsy.</p></div>
       <div class="winter-grid">
         <article class="winter-card" id="windbreaker"><img src="https://i.etsystatic.com/59865139/r/il/02399b/8994420314/il_794xN.8994420314_dnd4.jpg" alt="Schwarzer FREEGATEWEAR-Windbreaker mit Kapuze und goldfarbenem Brustschriftzug" loading="lazy" decoding="async">
           <div class="winter-card-copy"><h3>Schwarzer Windbreaker mit Kapuze</h3><p>Leichte Jacke mit goldfarbenem Brustschriftzug. Wasserabweisend bei leichtem Regen, nicht wasserdicht. Größen XS bis 3XL.</p><a class="product-action" href="https://www.etsy.com/de-en/listing/4634007031/black-hooded-windbreaker-with-gold">Windbreaker auf Etsy kaufen ↗</a></div>
         </article>
-        <article class="winter-card"><img src="https://i.etsystatic.com/59865139/r/il/803690/8993844188/il_fullxfull.8993844188_pblf.jpg" alt="Sleigh Mode Hoodie mit goldfarbenem FREEGATEWEAR-Brustdruck" loading="lazy" decoding="async">
-          <div class="winter-card-copy"><h3>Sleigh Mode Weihnachtshoodie</h3><p>Vintage Black mit goldfarbenem Brustschriftzug und einem 26 cm breiten Snowboard-Santa-Motiv auf dem Rücken.</p><a class="product-action" href="https://freegatewear.etsy.com/listing/4632673663">Santa-Hoodie kaufen ↗</a></div>
+        <article class="winter-card"><img src="https://i.etsystatic.com/59865139/r/il/f00620/8830213193/il_794xN.8830213193_jk5v.jpg" alt="Waldgrüner FREEGATEWEAR Lion Graphic Hoodie" loading="lazy" decoding="async">
+          <div class="winter-card-copy"><h3>Lion Graphic Hoodie – Waldgrün</h3><p>Goldenes Löwenmotiv und Akzente in Rot, Gold und Grün. Größen S bis 3XL.</p><a class="product-action" href="https://www.etsy.com/listing/4605460966">Lion Hoodie kaufen ↗</a></div>
         </article>
         <article class="winter-card"><img src="https://i.etsystatic.com/59865139/r/il/4c095f/8993194246/il_fullxfull.8993194246_dbht.jpg" alt="Komplett schwarze FREEGATEWEAR-Trainingshose an einem sitzenden Model" loading="lazy" decoding="async">
           <div class="winter-card-copy"><h3>FREEGATEWEAR Minimal Trainingshose — Schwarz</h3><p>Komplett schwarzer Stoff, Reißverschlusstaschen und ein altgoldener FREEGATEWEAR-Schriftzug.</p><a class="product-action" href="https://freegatewear.etsy.com/listing/4605460464">Trainingshose ansehen ↗</a></div>
@@ -299,6 +315,9 @@
         
         <article class="product-card" data-category="headwear"><figure><img src="https://i.etsystatic.com/59865139/r/il/40e6ec/8809276029/il_600x600.8809276029_o2w2.jpg" alt="Schwarze FREEGATEWEAR Beanie mit weiß gesticktem Schriftzug"></figure><div class="product-info"><p class="product-label">Caps &amp; Mützen</p><h3>FREEGATEWEAR Beanie mit Schriftzug</h3><p>Wähle Schwarz, Rot oder Weiß. Weiße Stickerei auf Schwarz; schwarze Stickerei auf Rot und Weiß. Einheitsgröße, passend für die meisten Erwachsenen.</p><span class="status">Auf Etsy erhältlich</span><br><a class="product-action" href="https://www.etsy.com/listing/4605440741" target="_blank" rel="noopener noreferrer">Beanie-Farbe wählen ↗</a></div></article>
         
+        <article class="product-card" data-category="hoodies"><figure><img src="https://i.etsystatic.com/59865139/r/il/803690/8993844188/il_fullxfull.8993844188_pblf.jpg" alt="Sleigh Mode Hoodie mit goldfarbenem FREEGATEWEAR-Brustdruck" loading="lazy" decoding="async"></figure>
+          <div class="product-info"><h3>Sleigh Mode Weihnachtshoodie</h3><p>Vintage Black mit goldfarbenem Brustschriftzug und einem 26 cm breiten Snowboard-Santa-Motiv auf dem Rücken.</p><a class="product-action" href="https://freegatewear.etsy.com/listing/4632673663">Santa-Hoodie kaufen ↗</a></div>
+        </article>
       </div>
     </section>
     <section class="manifesto-wrap" id="story">
